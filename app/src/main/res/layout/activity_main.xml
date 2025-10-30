@@ -94,8 +94,18 @@
         android:textColor="@color/white"
         android:background="@color/Bleu"
         android:textSize="18sp"
-        android:onClick="calculer"
-        android:text="@string/btnconsulter" />
+
+        android:text="Consulter" />
+
+    <TextView
+        android:id="@+id/msg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="félicitation"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:textSize="25dp"
+        android:layout_marginTop="20dp"/>
 
 
 </LinearLayout>
